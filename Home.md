@@ -1,6 +1,6 @@
 Welcome to the antssst wiki!
 
-Algorithm (0.0.7): TO DO(http://www.ncbi.nlm.nih.gov/pubmed/20851191, http://www.ncbi.nlm.nih.gov/pubmed/19818860)
+Algorithm (0.0.7): TO DO (http://www.ncbi.nlm.nih.gov/pubmed/20851191, http://www.ncbi.nlm.nih.gov/pubmed/19818860)
 
 Version tracking:
 
